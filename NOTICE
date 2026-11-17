@@ -1,0 +1,95 @@
+rctf2pages
+Copyright 2026 SIGPwny
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE),
+and includes material from the following works.
+
+-------------------------------------------------------------------------------
+ctfd2pages
+https://github.com/sigpwny/ctfd2pages
+Copyright 2022 SIGPwny
+Copyright 2022 Google LLC
+Licensed under the Apache License, Version 2.0
+
+The stage layout and these files are derived from ctfd2pages, and were
+modified for rctf2pages:
+
+  stage, lib.sh
+  00_init/run.sh, 01_scrape/run.sh, 02_localize_urls/run.sh,
+  03_archive_mode/run.sh, 04_hook_api/run.sh, 05_hook_flags/run.sh,
+  06_static_routes/run.sh, 99_push/run.sh
+  */stage.sh
+  01_scrape/index.js (command line handling)
+  05_hook_flags/index.js (flag hashing, from 08_hook_challenge/index.js)
+  05_hook_flags/flags.js (flag checking, from 08_hook_challenge/webpack/hooks.js)
+  README.md (parts of the usage and GitHub Pages setup instructions)
+
+-------------------------------------------------------------------------------
+rCTF
+https://github.com/otter-sec/rctf
+Copyright 2025 The rCTF Authors
+Licensed under the Apache License, Version 2.0
+
+These files are derived from rCTF, and were modified for rctf2pages:
+
+  04_hook_api/hooks.js (from the fetch interceptor of `rctf export`,
+    apps/cli/src/commands/export/interceptor.ts)
+  01_scrape/api.js (flagFilename, from apps/web/src/lib/utils/flags.ts)
+  05_hook_flags/flags.js (flag form markup, from
+    apps/web/src/routes/challenges/details/submit.svelte)
+
+-------------------------------------------------------------------------------
+Phosphor Icons
+https://github.com/phosphor-icons/core
+
+05_hook_flags/flags.js includes the "paper-plane-tilt" (fill) icon.
+
+MIT License
+
+Copyright (c) 2023 Phosphor Icons
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Tabler Icons
+https://github.com/tabler/tabler-icons
+
+05_hook_flags/flags.js includes the "check" icon.
+
+MIT License
+
+Copyright (c) 2020-2026 Paweł Kuna
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
